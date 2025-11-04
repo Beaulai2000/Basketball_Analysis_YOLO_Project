@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+yolo_venv*/
+.env
+
+# Large model or output files
+models/*.pt
+output_videos/
+input_videos/
+*.avi
+*.mp4
+
+# IDE and system files
+.DS_Store
+.idea/
+.vscode/
+
